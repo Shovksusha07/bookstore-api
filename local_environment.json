@@ -1,0 +1,16 @@
+{
+	"id": "f2ea2627-5236-4259-9d40-23ebc43011c0",
+	"name": "Local Bookstore",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "http://127.0.0.1:8000",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-05-12T08:33:26.770Z",
+	"_postman_exported_using": "Postman/12.10.0"
+}
